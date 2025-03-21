@@ -1,0 +1,3 @@
+El código asigna a B el valor de C. Luego, mientras A sea mayor que 0, disminuye A en 1 y aumenta C en 1 en cada iteración. Al final, A queda en 0 y C se incrementa en la cantidad que tenía A al inicio, mientras que B conserva el valor original de C.
+
+El código primero guarda el valor de C en B. Luego, en cada iteración del while, reduce A en 1 y también disminuye C en 1. Esto continúa hasta que A llegue a 0. Al final, C habrá disminuido en la cantidad que A tenía al inicio, mientras que B mantiene el valor original de C.
